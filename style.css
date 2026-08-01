@@ -1,0 +1,40 @@
+:root {
+    --main-color: #3a6cf4;
+    --accent-color: #5ddb6b;
+    --dark-color: #1a1a2e;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.card {
+    transition: 0.7s ease;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 5px 25px black;
+}
+
+.navbar-brand img:hover {
+    transform: scale(1.1);
+    transition: 0.5s ease;
+}
+
+.btn {
+    transition: 0.5s ease;
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+}
+
+footer a {
+    color: white;
+    text-decoration: none;
+}
+
+footer a:hover {
+    color: var(--accent-color);
+}
